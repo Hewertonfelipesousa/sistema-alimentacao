@@ -115,3 +115,4 @@ sistema-alimentacao/
 
 Este documento continua com instruções detalhadas de instalação, configuração, uso do sistema e manutenção. Consulte as seções seguintes para informações específicas sobre cada aspecto do sistema.
 
+# sistema-alimentacao
